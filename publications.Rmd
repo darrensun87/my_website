@@ -34,6 +34,7 @@ body{ /* Normal  */
 
 
 ### **First or Corresponding Author**
+1. Luo JS, Liu JY, Liu RY, Sun F, Chang C, Ji Y, Shi YH, **Sun SZ**\*, Cao WN. Wearable device-based sleep-stage composition and incident type 2 diabetes: a prospective cohort study using compositional data analysis. Sleep 2027.
 1. Yuan K, Ling X, Wang FR, Pi YY, Wu GH, Lv X, Wen YQ, Wang L, Chen GL, Chen Z, Yin J, Chen Q, Cao J, Cao WN, Wu XB, Zhou NY, **Sun SZ**\*. Gestational exposure to PM~2.5~ and its chemical constituents and maternal biological age acceleration: A retrospective cohort study. Ecotoxicology and Environmental Safety 2026.
 
 1. Du YF, Abuduwayiti R, Sun F, Lin H, Chang C, **Sun SZ**\*, Cao WN. [Prevalence and associated factors of COPD awareness and screening intention among community-dwelling older adults in China](lib/COPD-601417.pdf). International Journal of Chronic Obstructive Pulmonary Disease 2026;21. https://doi.org/10.2147/COPD.S601417
@@ -144,7 +145,7 @@ https://doi.org/10.1016/j.atmosenv.2026.122313
 
 ### **Co-author**
 
-87. Wang HT, Wang JY, Meng XN, **Sun SZ**, Li JL, Wang YX. [Mendelian Randomization and Mediation Examination of the IgG N-Glycome Link Between Lifestyles and Age-Related Diseases](lib/Mediators of Inflammation - 2026.pdf). Mediators of Inflammation 2026;2146565.
+88. Wang HT, Wang JY, Meng XN, **Sun SZ**, Li JL, Wang YX. [Mendelian Randomization and Mediation Examination of the IgG N-Glycome Link Between Lifestyles and Age-Related Diseases](lib/Mediators of Inflammation - 2026.pdf). Mediators of Inflammation 2026;2146565.
 https://doi.org/10.1155/mi/2146565 
 
 83. Sun YN, Qiao BY, Meng X, Wang MH, Zhang H, Wang ZF, **Sun SZ**, Zheng DQ, Yan YX, Wu LJ, Zhao YN, Dong WH, Liu K. [Nonlinear associations between exposure to natural environments and biological aging: A cohort study of middle-aged and older adults in China](lib/1-s2.0-S0531556526002627-main.pdf). Experimental Gerontology 2026;224:113283. https://doi.org/10.1016/j.exger.2026.113283
