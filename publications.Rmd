@@ -41,7 +41,7 @@ body{ /* Normal  */
 1. Ma N, Cao WN, Yin J, Wang FR, Li CR, **Sun SZ**\*. [Ambient air pollution exposure before and during pregnancy and risk of hypertensive disorders of pregnancy: a large multi-center cohort study](lib/1-s2.0-S0304389426032218-main.pdf). Journal of Hazardous Materials 2026;520:144240.
 https://doi.org/10.1016/10.1016/j.jhazmat.2026.144240.
 
-1. Liang T, Zhao S, Cao WN, Zeng Q, **Sun SZ**\*. Exposure to non-optimum ambient temperature and semen quality among reproductive-aged men in China. Ecotoxicology and Environmental Safety 2026.
+1. Liang T, Zhao S, Cao WN, Zeng Q, **Sun SZ**\*. [Exposure to non-optimum ambient temperature and semen quality among reproductive-aged men in China](lib/1-s2.0-S0147651326014739-main.pdf). Ecotoxicology and Environmental Safety 2026;328:121143. https://doi.org/10.1016/j.ecoenv.2026.121143
 
 1. Wu GH, Yin J, Liu JY, Zhao S, **Sun SZ**\*. Heath risks from airborne exposures and extreme weather in a changing climate: Co-exposures and cascading effect. Research Connections 2026. https://doi.org/10.1093/rescon/vmag226
 
